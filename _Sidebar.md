@@ -2,11 +2,12 @@
 - :book: [Intro](Intro.md)
 - :gear: [Installation](Installation.md)
 - Modules
-  - :battery: [Battery Module](https://github.com/laisoJS/Polybar-theme/wiki/Battery)
-  - :date: [Date Module](https://github.com/laisoJS/Polybar-theme/wiki/Date)
-  - :globe_with_meridians: [Network Module](https://github.com/laisoJS/Polybar-theme/wiki/Network)
-  - :play_or_pause_button: [Player Control Module](https://github.com/laisoJS/Polybar-theme/wiki/Player)
-  - :arrows_counterclockwise: [Power Management Module](https://github.com/laisoJS/Polybar-theme/wiki/Power)
-  - :sound: [PulseAudio Module](https://github.com/laisoJS/Polybar-theme/wiki/Audio)
+  - :battery: [Battery](https://github.com/laisoJS/Polybar-theme/wiki/Battery)
+  - :date: [Date](https://github.com/laisoJS/Polybar-theme/wiki/Date)
+  - :globe_with_meridians: [Network](https://github.com/laisoJS/Polybar-theme/wiki/Network)
+  - :play_or_pause_button: [Player Control](https://github.com/laisoJS/Polybar-theme/wiki/Playerctl)
+  - :notes: [Song info]
+  - :arrows_counterclockwise: [Power Management](https://github.com/laisoJS/Polybar-theme/wiki/Power)
+  - :sound: [PulseAudio](https://github.com/laisoJS/Polybar-theme/wiki/Audio)
 - [Contributing](Contributing.md)
 - [About](About.md)
