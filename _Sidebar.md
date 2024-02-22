@@ -6,7 +6,7 @@
   - :date: [Date](https://github.com/laisoJS/Polybar-theme/wiki/Date)
   - :globe_with_meridians: [Network](https://github.com/laisoJS/Polybar-theme/wiki/Network)
   - :play_or_pause_button: [Player Control](https://github.com/laisoJS/Polybar-theme/wiki/Playerctl)
-  - :notes: [Song info]
+  - :notes: [Song info](https://github.com/laisoJS/Polybar-theme/wiki/SongInfo)
   - :arrows_counterclockwise: [Power Management](https://github.com/laisoJS/Polybar-theme/wiki/Power)
   - :sound: [PulseAudio](https://github.com/laisoJS/Polybar-theme/wiki/Audio)
 - [Contributing](Contributing.md)
