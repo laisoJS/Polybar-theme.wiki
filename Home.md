@@ -11,3 +11,14 @@ To get started with the Polybar theme, follow these steps:
    chmod +x setup.sh
    ./setup.sh
    ```
+2. **Basic customization :**\
+   The colors schemes are located in the `themes` folder. They come from the official [catppuccin colors palette](https://github.com/catppuccin/catppuccin?tab=readme-ov-file#-palette).\
+   If you want some custom colors, you can create a new file in the `themes` folder and import it in the `config.ini` under the `[colors]` with\
+   `include-file = themes/yourfilename.ini`.\
+   Here's an example of how to create a custom colors scheme:
+   ```ini
+   [colors]
+   base =
+   text =
+   surface1 = 
+   ```
